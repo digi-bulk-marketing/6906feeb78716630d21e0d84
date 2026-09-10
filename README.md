@@ -1,9 +1,14 @@
 # WAI bot.AI
 
-- Rebranding ID: 6906feeb78716630d21e0d84
-- User ID: 6393f1297078e3ffe5aa76cd
-- App name: WAI bot.AI
-- Product name: Button Sender
+WAI bot.AI by AiBuiltSales.com.
 
-App logo: https://api.digibulkmarketing.com/media/uploads/image/631ec081-1806-41cc-816f-d4ef53260b63.png
-![App Logo](https://api.digibulkmarketing.com/media/uploads/image/631ec081-1806-41cc-816f-d4ef53260b63.png)
+## Installation
+
+### Windows
+1. Download the latest **`.exe`** installer from the [Releases page](https://github.com/digi-bulk-marketing/6906feeb78716630d21e0d84/releases/latest).
+2. Run the installer and follow the prompts.
+3. Launch **WAI bot.AI** from the Start menu.
+
+## Updates
+
+Download the newest installer from the [Releases page](https://github.com/digi-bulk-marketing/6906feeb78716630d21e0d84/releases/latest) and reinstall.
